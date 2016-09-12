@@ -3,6 +3,7 @@
 - add other projects
 - update photo
 - add personal information
+- personalize style more
 
 ### Bugs:
 - modal not sized correctly
